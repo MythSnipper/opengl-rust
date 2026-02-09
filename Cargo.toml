@@ -1,0 +1,8 @@
+[package]
+name = "opengl"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+glium = {version = "0.36.0"}
+
